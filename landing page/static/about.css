@@ -1,0 +1,112 @@
+/* ===== دایره‌های متحرک پس‌زمینه ===== */
+.bg-circles {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.bg-circles span {
+    position: absolute;
+    top: var(--y);
+    left: var(--x);
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 20px var(--glow);
+    opacity: 0.25;
+    animation: orbit var(--time) linear infinite;
+}
+
+.bg-circles span:nth-child(even) {
+    border-color: var(--glow);
+    background-color: rgba(161, 197, 255, 0.12);
+    animation-direction: reverse;
+}
+
+.bg-circles span:nth-child(1) { --x: 8%;  --y: 18%; --size: 90px;  --r: 40px; --time: 12s; }
+.bg-circles span:nth-child(2) { --x: 75%; --y: 12%; --size: 140px; --r: 60px; --time: 18s; }
+.bg-circles span:nth-child(3) { --x: 45%; --y: 45%; --size: 50px;  --r: 90px; --time: 10s; }
+.bg-circles span:nth-child(4) { --x: 12%; --y: 70%; --size: 160px; --r: 50px; --time: 20s; }
+.bg-circles span:nth-child(5) { --x: 68%; --y: 65%; --size: 70px;  --r: 80px; --time: 14s; }
+.bg-circles span:nth-child(6) { --x: 88%; --y: 42%; --size: 40px;  --r: 45px; --time: 8s; }
+
+/* چرخش روی مسیر دایره‌ای */
+@keyframes orbit {
+    from { transform: rotate(0deg) translateX(var(--r)) rotate(0deg); }
+    to   { transform: rotate(360deg) translateX(var(--r)) rotate(-360deg); }
+}
+
+/* ===== محتوا ===== */
+.intro {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+    line-height: 2;
+}
+
+.about-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.about-card {
+    width: 300px;
+    max-width: 100%;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: var(--muted);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    box-shadow: 5px 2px 5px 0 rgba(255, 251, 0, 0.75);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: -5px 4px 18px var(--glow);
+}
+
+.about-card i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--navy-dark);
+}
+
+.about-card h2 {
+    margin: 18px 0 10px;
+    font-size: 22px;
+    color: var(--navy-dark);
+}
+
+.about-card p {
+    margin: 0;
+    line-height: 2;
+    color: var(--navy-dark);
+}
+
+.cta {
+    display: block;
+    width: 220px;
+    margin: 0 auto;
+    padding: 12px;
+    text-align: center;
+    background: linear-gradient(24deg, #fffb00 0%, #1c2541 35%);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bg-circles span {
+        animation: none;
+    }
+}

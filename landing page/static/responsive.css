@@ -1,0 +1,137 @@
+/* ===== Bottom navigation ===== */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    background-color: var(--navy-dark);
+    border-top: 1px solid var(--line);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.bottom-nav a {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 8px 2px;
+    border: none;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.bottom-nav i {
+    color: var(--accent);
+    font-size: 22px;
+}
+
+.bottom-nav .this-page {
+    color: var(--accent);
+}
+
+/* دسکتاپ: نوار پایین مخفی است */
+@media (min-width: 992px) {
+    .bottom-nav {
+        display: none;
+    }
+}
+
+/* کارت‌ها اگر جا نشدند، به خط بعد بروند */
+.card-container {
+    flex-wrap: wrap;
+}
+
+/* ===== Tablet & mobile ===== */
+@media (max-width: 991.98px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    header,
+    .container {
+        padding: 12px;
+    }
+
+    header h3 {
+        font-size: 20px;
+        margin: 0;
+    }
+
+    header .signup {
+        display: inline-block;
+        padding: 6px 0;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    header i {
+        font-size: 20px;
+    }
+
+    .percent {
+        height: 55px;
+        left: 12px;
+        top: 0;
+    }
+
+    h1 {
+        margin: 20px 70px;
+        font-size: 28px;
+    }
+
+    .footer {
+        margin-top: 40px;
+        padding: 30px 20px calc(90px + env(safe-area-inset-bottom, 0px));
+        text-align: center;
+    }
+
+    .footer p {
+        text-align: center;
+    }
+
+    .footer-links {
+        align-items: center;
+        margin-top: 20px;
+    }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 575.98px) {
+    main br {
+        display: none;
+    }
+
+    .card-container {
+        padding: 10px 16px;
+        gap: 20px;
+    }
+
+    .box {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        margin: 0;
+    }
+
+    .box img {
+        width: 60%;
+    }
+
+    .box br {
+        display: none;
+    }
+
+    .box p {
+        position: static;
+    }
+
+    .box .show {
+        position: static;
+        display: block;
+        width: 100%;
+        margin-top: 12px;
+    }
+}
