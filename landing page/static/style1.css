@@ -71,14 +71,12 @@ header.container {
 .hero {
     position: relative;
 }
-
 .hero img {
     width: 100%;
     height: auto;
     object-fit: contain;
     display: block;
     border-radius: 30px;
-}
 }
 
 /* ===== Button ===== */
