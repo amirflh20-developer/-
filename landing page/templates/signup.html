@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود به آفرینو</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../static/login.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="./index.html">
+            آفرینو <i class="bi bi-hearts"></i>
+        </a>
+        <a class="back-link" href="./index.html">
+            بازگشت به صفحه اصلی <i class="bi bi-arrow-left"></i>
+        </a>
+    </header>
+
+    <main class="login-page container">
+        <section class="login-card">
+            <div class="brand-mark">
+                <i class="bi bi-person-circle"></i>
+            </div>
+
+            <h1>خوش برگشتی!</h1>
+            <p class="subtitle">برای ورود به حساب کاربری آفرینو، اطلاعاتت رو وارد کن.</p>
+
+            <!-- این فرم فعلاً نمایشی است و به بک‌اند متصل نیست. -->
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="phone">شماره موبایل</label>
+                    <div class="input-wrap">
+                        <i class="bi bi-phone"></i>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="مثلاً 09123456789"
+                            inputmode="numeric"
+                            autocomplete="tel"
+                            maxlength="11"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">رمز عبور</label>
+                    <div class="input-wrap">
+                        <i class="bi bi-lock"></i>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="رمز عبورت رو وارد کن"
+                            autocomplete="current-password"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" name="remember">
+                        <span>مرا به خاطر بسپار</span>
+                    </label>
+                    <a href="#" class="forgot-link">رمز عبورم رو فراموش کردم</a>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    ورود به حساب <i class="bi bi-arrow-left"></i>
+                </button>
+            </form>
+
+            <div class="separator"><span>یا</span></div>
+
+            <p class="signup-text">
+                هنوز حساب کاربری نداری؟
+                <a href="./signup.html">ثبت‌نام کن</a>
+            </p>
+        </section>
+
+        <p class="page-note">
+            <i class="bi bi-shield-check"></i>
+            خرید هوشمندانه‌تر، با پیشنهادهای آفرینو
+        </p>
+    </main>
+
+</body>
+</html>
