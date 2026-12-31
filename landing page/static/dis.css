@@ -12,6 +12,7 @@
 
 /* ===== Base ===== */
 * {
+    box-sizing: border-box;
     margin: 0;
 }
 
@@ -82,10 +83,10 @@ img{
 
 .deal-section {
     gap: 50px;
-    width: 87%;
+    width: 92%;
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 15px;
     margin: 35px auto;
     padding: 15px;
     background-color:#3A506B;
@@ -107,10 +108,11 @@ img{
     background: transparent;
     text-align: center;
     height: 300px;
-    width: 200px;
+    width: auto;
     border-radius: 20px;
     z-index: 1;
-
+    flex: 1 1 0;
+    min-width: 0;
 }
 .product-card a:hover{
     transform: perspective(800px)rotateX(8deg)rotateY(-12deg)translateY(-4px);
@@ -135,7 +137,7 @@ img{
     to { --angle: 360deg; }
 }
 .product-card h3{
-    font-size: 19px;
+    font-size: 16px;    
     color: var(--text);
 }
 .product-icon {
@@ -153,9 +155,9 @@ img{
     color: rgb(255, 147, 24);
 }
 .deal-info {
-    flex: 0 0 220px;
+    flex: 0 0 165px;
     text-align: center;
-    padding: 15px;
+    padding: 5px;
 }
 
 .deal-info > i {
@@ -206,7 +208,10 @@ img{
     font-size: 13px;
     transition: transform 0.4s ease;
 }
-
+.product-card p{
+    font-size: 12px;
+    white-space: nowrap;
+}
 
 /* ===== Footer ===== */
 
@@ -406,4 +411,20 @@ html {
 
 .deal-section {
     scroll-margin-top: 15px;
+}
+/* ===== Laptop ===== */
+
+@media (max-width: 1200px) {
+    .deal-section {
+        gap: 10px;
+        width: 96%;
+    }
+
+    .deal-info {
+        flex-basis: 140px;
+    }
+
+    .product-card h3 {
+        font-size: 14px;
+    }
 }
